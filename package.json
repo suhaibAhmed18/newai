@@ -1,0 +1,14 @@
+{
+  "name": "arekos-ai",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File scripts/dev.ps1",
+    "dev:desktop": "npm --workspace apps/desktop run dev",
+    "dev:sidecar": "powershell -Command \"cd apps/sidecar; .venv/Scripts/Activate.ps1; uvicorn arekos.main:app --host 127.0.0.1 --port 8765 --reload\"",
+    "preview:ui": "npm --workspace apps/desktop run preview:ui",
+    "test:sidecar": "powershell -Command \"cd apps/sidecar; .venv/Scripts/Activate.ps1; pytest -v\"",
+    "test:desktop": "npm --workspace apps/desktop run test"
+  }
+}

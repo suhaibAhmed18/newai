@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+out/
+.vite/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env
+.env
+.env.local
+
+# Build artifacts
+apps/desktop/dist-electron/
+apps/desktop/release/
+
+# Local user data accidentally placed in repo
+chats.db
+recordings/
+screenshots/
+transcripts/
+logs/

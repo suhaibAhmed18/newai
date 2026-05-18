@@ -1,0 +1,7 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export default function VariantB() {
+    return (_jsxs("div", { className: "flex h-full bg-zinc-950 font-mono text-sm text-zinc-100", children: [_jsxs("aside", { className: "w-56 border-r border-zinc-800 p-2", children: [_jsx("div", { className: "mb-2 text-xs text-zinc-500", children: "~/conversations" }), ["20260510-standup", "20260509-refactor", "20260508-whisper"].map((t) => (_jsx("button", { className: "block w-full truncate rounded px-2 py-1 text-left text-xs hover:bg-zinc-900", children: t }, t)))] }), _jsxs("main", { className: "flex flex-1 flex-col", children: [_jsxs("div", { className: "flex-1 space-y-3 overflow-y-auto p-4", children: [_jsx(Line, { role: "user", text: "summarize the spec in 3 bullets" }), _jsx(Line, { role: "assistant", text: "local windows assistant - offline llm + sandboxed tools - v1 = file/transcribe/screen/shell" })] }), _jsx("div", { className: "border-t border-zinc-800 p-2", children: _jsxs("div", { className: "flex items-center gap-2 text-zinc-400", children: [_jsx("span", { children: ">" }), _jsx("input", { className: "flex-1 bg-transparent outline-none", placeholder: "type a message" })] }) })] })] }));
+}
+function Line({ role, text }) {
+    return (_jsxs("div", { className: "flex gap-3", children: [_jsx("span", { className: role === "user" ? "text-emerald-400" : "text-amber-400", children: role === "user" ? "you" : "ai " }), _jsx("span", { className: "flex-1 whitespace-pre-wrap", children: text })] }));
+}
